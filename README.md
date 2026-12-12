@@ -4,23 +4,25 @@ Library to render 2D graphics.
 ## Summary
 
 Programatically generate 2D images as png or jpg.
+
 It contains a utility to repair broken opensource ttf files.
 
 
 ### Shout out to **gg**
 
-Shout out to https://github.com/fogleman/gg.git on which this implementation is based.
+Shout out to `https://github.com/fogleman/gg.git` on which this implementation is based.
 That project is a bit out of date and doesnt seem to be supported any longer.
 That project uses Go's legacy github.com/golang/freetype library which is an incomplete, unmaintained port.
-This library uses the official, actively maintained golang.org/x/image/font/opentype.
+This library uses the official, actively maintained `golang.org/x/image/font/opentype`.
 It handles modern OpenType and TrueType cmap tables **without** the following restriction:
 
 cmap parser explicitly rejects any subtable where language != 0 with UnsupportedError("language: 1")
 
-Example error output:
+Example error output from the legacy `github.com/golang/freetype` library:
 ```
 ttf: freetype: unsupported TrueType feature: language: 1
 ```
+
 
 ### Repairing broken **ttf** files
 
